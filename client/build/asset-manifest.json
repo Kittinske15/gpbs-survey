@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/gpbs-survey/static/css/main.dfc2e918.css",
-    "main.js": "/gpbs-survey/static/js/main.e9389632.js",
+    "main.css": "/gpbs-survey/static/css/main.26955f60.css",
+    "main.js": "/gpbs-survey/static/js/main.dd349f34.js",
     "index.html": "/gpbs-survey/index.html",
-    "main.dfc2e918.css.map": "/gpbs-survey/static/css/main.dfc2e918.css.map",
-    "main.e9389632.js.map": "/gpbs-survey/static/js/main.e9389632.js.map"
+    "main.26955f60.css.map": "/gpbs-survey/static/css/main.26955f60.css.map",
+    "main.dd349f34.js.map": "/gpbs-survey/static/js/main.dd349f34.js.map"
   },
   "entrypoints": [
-    "static/css/main.dfc2e918.css",
-    "static/js/main.e9389632.js"
+    "static/css/main.26955f60.css",
+    "static/js/main.dd349f34.js"
   ]
 }

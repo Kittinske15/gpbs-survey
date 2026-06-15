@@ -29,12 +29,11 @@
   margin-bottom: 36px;
 }
 
-.brand-mark {
+.brand-logo {
   background: #fff;
-  color: #0b1f3a;
-  font-weight: 800;
-  font-size: 20px;
-  letter-spacing: 1px;
+  height: 38px;
+  width: auto;
+  display: block;
   padding: 8px 14px;
   border-radius: 12px;
   box-shadow: 0 6px 18px rgba(8, 20, 45, 0.25);
