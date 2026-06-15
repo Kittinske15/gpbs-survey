@@ -1,0 +1,19 @@
+{
+  "name": "gpbs-survey-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GPBS Webinar Survey API",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

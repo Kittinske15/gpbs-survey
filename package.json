@@ -1,0 +1,21 @@
+{
+  "name": "gpbs-survey",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GPBS Webinar Topic Survey - collect which webinar topics customers want to hear",
+  "main": "server/app.js",
+  "scripts": {
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start",
+    "dev": "concurrently \"cd server && npm run dev\" \"cd client && npm start\"",
+    "server": "cd server && npm start",
+    "client": "cd client && npm start"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "keywords": ["react", "express", "survey", "webinar"],
+  "license": "ISC"
+}
